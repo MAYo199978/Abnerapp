@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Abner app</string>
+    <string name="app_title">Desarrollo Móvil Integral</string>
+    <string name="app_subtitle">Planeación &amp; Proceso de Desarrollo Móvil</string>
+    <string name="image_description">Ilustración del proceso de desarrollo de software colaborativo</string>
+    <string name="btn_show_message">🚀 Mostrar Roles y Actividades</string>
+    <string name="toast_message">¡Bienvenido! Modelo Scrum: Product Owner, Scrum Master y Dev Team colaborando en Sprints.</string>
+    <string name="course_info">UT Selva • Ing. en Desarrollo y Gestión de Software • 10° Cuatrimestre</string>
+
+    <string name="section_tech_stack">Stack Tecnológico y Planeación</string>
+    <string name="tech_methodology">Metodología: Scrum (Ágil)</string>
+    <string name="tech_architecture">Arquitectura: MVVM + Clean Code</string>
+    <string name="tech_framework">Framework: Jetpack Compose / Kotlin</string>
+    <string name="tech_versioning">Control de Versiones: Git &amp; GitHub</string>
+
+    <string name="roles_title">👥 Roles en el Modelo de Proceso</string>
+    <string name="role_po_title">1. Product Owner (PO)</string>
+    <string name="role_po_desc">Gestiona el Product Backlog, prioriza historias de usuario y define la visión del producto final.</string>
+
+    <string name="role_sm_title">2. Scrum Master (SM)</string>
+    <string name="role_sm_desc">Facilita las ceremonias, remueve bloqueos del equipo y asegura el cumplimiento del framework Scrum.</string>
+
+    <string name="role_dev_title">3. Equipo de Desarrollo (Dev Team)</string>
+    <string name="role_dev_desc">Diseña la arquitectura, construye el código fuente, realiza pruebas unitarias e integra la aplicación.</string>
+
+    <string name="activities_title">🔄 Actividades Principales del Proceso</string>
+    <string name="act_planning_title">• Sprint Planning</string>
+    <string name="act_planning_desc">Estimación de esfuerzo y selección de tareas del backlog para el ciclo actual.</string>
+
+    <string name="act_daily_title">• Daily Standup</string>
+    <string name="act_daily_desc">Reunión diaria de 15 minutos para sincronizar progresos e identificar impedimentos.</string>
+
+    <string name="act_review_title">• Sprint Review &amp; Retrospectiva</string>
+    <string name="act_review_desc">Demostración del incremento de software al cliente y reflexión para la mejora continua del equipo.</string>
+
+    <string name="repo_link_title">🔗 Repositorio del Proyecto:</string>
+    <string name="repo_link_url">https://github.com/usuario/Abnerapp-DMI</string>
+</resources>

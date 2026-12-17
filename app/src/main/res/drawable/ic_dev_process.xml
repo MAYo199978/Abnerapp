@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#006494"
+        android:pathData="M12,2 C6.48,2 2,6.48 2,12 C2,17.52 6.48,22 12,22 C17.52,22 22,17.52 22,12 C22,6.48 17.52,2 12,2 Z"/>
+    <!-- Laptop screen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M7,7 H17 V13 H7 Z"/>
+    <!-- Code bracket / symbol inside screen -->
+    <path
+        android:fillColor="#006494"
+        android:pathData="M9.5,8.5 L8,10 L9.5,11.5 M14.5,8.5 L16,10 L14.5,11.5 M11,12 L13,8"/>
+    <!-- Laptop base -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M5,14 H19 V15.5 C19,16 18.5,16.5 18,16.5 H6 C5.5,16.5 5,16 5,15.5 Z"/>
+    <!-- Gear / Settings icon top right representing methodology/process -->
+    <path
+        android:fillColor="#FFB703"
+        android:pathData="M18.5,5.5 C18.2,5.5 18,5.3 18,5 C18,4.7 18.2,4.5 18.5,4.5 C18.8,4.5 19,4.7 19,5 C19,5.3 18.8,5.5 18.5,5.5 Z"/>
+</vector>
